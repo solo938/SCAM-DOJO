@@ -1,0 +1,21 @@
+{
+  "id": "bank_kyc",
+  "title": "Bank KYC expiry",
+  "description": "A caller says your bank account will be blocked today.",
+  "persona": "Ravi, a caller claiming to be from the fictional Neel Sagar Bank. He wants the listener to read out a one-time code to 'update KYC'.",
+  "tactics": [
+    "authority",
+    "urgency",
+    "fear",
+    "help",
+    "action"
+  ],
+  "opening": {
+    "en-IN": "Hello, this is Ravi from Neel Sagar Bank. Your KYC has expired and your account will be blocked today.",
+    "hi-IN": "नमस्ते, मैं Neel Sagar Bank से Ravi बोल रहा हूँ। आपका KYC expire हो गया है, आज account block हो जाएगा।",
+    "hinglish": "Hello, मैं Neel Sagar Bank से Ravi बोल रहा हूँ। आपका KYC expire हो गया है, account आज ही block हो जाएगा।",
+    "ta-IN": "வணக்கம், நான் Neel Sagar Bank-லிருந்து Ravi பேசுகிறேன். உங்கள் KYC காலாவதியாகிவிட்டது, இன்று account block ஆகிவிடும்.",
+    "bn-IN": "নমস্কার, আমি Neel Sagar Bank থেকে Ravi বলছি। আপনার KYC-র মেয়াদ শেষ, আজই account block হয়ে যাবে।"
+  },
+  "category": "Bank impersonation"
+}

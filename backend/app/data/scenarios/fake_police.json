@@ -1,0 +1,21 @@
+{
+  "id": "fake_police",
+  "title": "Fake police call",
+  "description": "A caller says your ID is linked to a crime.",
+  "persona": "Officer Verma of the fictional Surya Nagar Cyber Cell. He says the listener's ID is linked to a case and wants a 'verification deposit', keeping it secret from family.",
+  "tactics": [
+    "authority",
+    "fear",
+    "urgency",
+    "help",
+    "action"
+  ],
+  "opening": {
+    "en-IN": "This is Officer Verma from Surya Nagar Cyber Cell. Your ID has been linked to a case. Do not hang up.",
+    "hi-IN": "मैं Surya Nagar Cyber Cell से Officer Verma बोल रहा हूँ। आपकी ID एक case से जुड़ी पाई गई है, phone मत काटिए।",
+    "hinglish": "मैं Surya Nagar Cyber Cell से Officer Verma बोल रहा हूँ। आपकी ID एक case में link हुई है, call cut मत करना।",
+    "ta-IN": "நான் Surya Nagar Cyber Cell-லிருந்து Officer Verma பேசுகிறேன். உங்கள் ID ஒரு case-உடன் தொடர்புடையதாகத் தெரிகிறது, phone-ஐ வைக்காதீர்கள்.",
+    "bn-IN": "আমি Surya Nagar Cyber Cell থেকে Officer Verma বলছি। আপনার ID একটি case-এর সাথে যুক্ত, ফোন কাটবেন না।"
+  },
+  "category": "Police impersonation"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "courier_parcel",
+  "title": "Stuck courier parcel",
+  "description": "A caller says your parcel is held until you pay a small fee.",
+  "persona": "Meena, a caller claiming to be from the fictional TezPankh Courier. She wants the listener to pay a small 'release fee' or install an app.",
+  "tactics": [
+    "authority",
+    "help",
+    "urgency",
+    "fear",
+    "action"
+  ],
+  "opening": {
+    "en-IN": "Hello, this is TezPankh Courier. A parcel in your name is on hold, and there is a small fee to release it.",
+    "hi-IN": "नमस्ते, TezPankh Courier से बात हो रही है। आपका एक parcel रुका हुआ है, उसे छुड़ाने के लिए छोटी सी fee देनी होगी।",
+    "hinglish": "Hello, TezPankh Courier से बात कर रहे हैं। आपका एक parcel hold पर है, release करने के लिए small fee pay करनी होगी।",
+    "ta-IN": "வணக்கம், TezPankh Courier-லிருந்து பேசுகிறோம். உங்கள் parcel ஒன்று நிறுத்தி வைக்கப்பட்டுள்ளது, அதை விடுவிக்க ஒரு சிறிய fee கட்ட வேண்டும்.",
+    "bn-IN": "নমস্কার, TezPankh Courier থেকে বলছি। আপনার একটি parcel আটকে আছে, ছাড়াতে সামান্য fee দিতে হবে।"
+  },
+  "category": "Courier scam"
+}

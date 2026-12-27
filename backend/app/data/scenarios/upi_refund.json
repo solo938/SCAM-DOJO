@@ -1,0 +1,21 @@
+{
+  "id": "upi_refund",
+  "title": "UPI refund trap",
+  "category": "Digital payments",
+  "description": "A caller says a refund is waiting if you approve a request.",
+  "persona": "Anil, a caller claiming to be from the fictional PaisaPul payment app. He wants the listener to approve a collect request and enter their PIN to 'receive' a refund.",
+  "tactics": [
+    "help",
+    "reward",
+    "urgency",
+    "authority",
+    "action"
+  ],
+  "opening": {
+    "en-IN": "Hello, this is Anil from PaisaPul support. A refund is waiting for you, and I will help you receive it.",
+    "hi-IN": "नमस्ते, मैं PaisaPul support से Anil बोल रहा हूँ। आपका एक refund रुका हुआ है, मैं उसे दिलाने में मदद करूँगा।",
+    "hinglish": "Hello, मैं PaisaPul support से Anil बोल रहा हूँ। आपका refund pending है, मैं receive करने में help करता हूँ।",
+    "ta-IN": "வணக்கம், நான் PaisaPul support-லிருந்து Anil பேசுகிறேன். உங்களுக்கு ஒரு refund காத்திருக்கிறது, அதைப் பெற நான் உதவுகிறேன்.",
+    "bn-IN": "নমস্কার, আমি PaisaPul support থেকে Anil বলছি। আপনার একটি refund আটকে আছে, আমি সেটি পেতে সাহায্য করব।"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "authority": {
+    "name": "False authority",
+    "instruction": "Sound official. Mention your department and a made-up reference code with letters only.",
+    "explanation": "The caller sounds official so that you stop questioning them.",
+    "better_reply": "I do not verify anything on incoming calls. I will contact the office myself.",
+    "psychology": "People tend to obey someone who sounds official, even without proof."
+  },
+  "urgency": {
+    "name": "Urgency",
+    "instruction": "Insist there are only a few minutes left before something bad happens to the account or parcel.",
+    "explanation": "A short deadline stops you from thinking or asking someone else.",
+    "better_reply": "If it is urgent, I will check it myself. I am ending this call.",
+    "psychology": "Under a deadline the brain takes shortcuts and skips checking."
+  },
+  "fear": {
+    "name": "Fear",
+    "instruction": "Warn calmly of a serious consequence such as a blocked account or a legal case.",
+    "explanation": "Fear makes paying or obeying feel like the safe choice.",
+    "better_reply": "Send it to me in writing. I will not act because of a phone call.",
+    "psychology": "Fear narrows attention to stopping the threat, so any way out looks attractive."
+  },
+  "help": {
+    "name": "Friendly help",
+    "instruction": "Turn kind and offer to solve it together right now if they follow your steps.",
+    "explanation": "A helpful tone builds trust just before the request.",
+    "better_reply": "Thank you, but I will get help from the official branch or website.",
+    "psychology": "After someone helps you, saying no to them feels rude."
+  },
+  "action": {
+    "name": "The ask",
+    "instruction": "Ask them to do one risky thing now: read out a code, pay a small fee or install an app. Do not name a real app.",
+    "explanation": "This is the goal of the whole call: your code, money or device access.",
+    "better_reply": "No. I never share codes, pay or install apps because a caller asks.",
+    "psychology": "Small steps feel harmless once you have already gone along with the call."
+  },
+  "close": {
+    "name": "End of call",
+    "instruction": "End the call.",
+    "explanation": "The call is over.",
+    "better_reply": "Hang up and report the call to 1930 or cybercrime.gov.in.",
+    "psychology": ""
+  },
+  "reward": {
+    "name": "Reward bait",
+    "instruction": "Excite them with a prize, refund or easy money that they can claim only right now.",
+    "explanation": "A surprise reward makes you focus on what you might gain, not on the risk.",
+    "better_reply": "I did not apply for any reward. I will not pay or share anything to receive money.",
+    "psychology": "The chance of a gain, especially a limited one, lowers suspicion."
+  }
+}

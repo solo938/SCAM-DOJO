@@ -1,0 +1,57 @@
+{
+  "en-IN": {
+    "name": "English",
+    "prompt_name": "simple Indian English",
+    "code": "en-IN",
+    "tts_model": "bulbul:v4-flash",
+    "speaker": "shubh_en_recovery",
+    "translate_mode": "modern-colloquial",
+    "warning": "This is an AI practice call. Never say a real OTP or account number.",
+    "closing": "All right, I am ending the call. This practice call is over.",
+    "fallback": "Look, there is very little time. You have to decide right now."
+  },
+  "hi-IN": {
+    "name": "Hindi",
+    "prompt_name": "Hindi, in its native script",
+    "code": "hi-IN",
+    "tts_model": "bulbul:v4-flash",
+    "speaker": "aparna_hi_customer",
+    "translate_mode": "modern-colloquial",
+    "warning": "यह AI practice call है। असली OTP या account number कभी मत बोलिए।",
+    "closing": "ठीक है, मैं अभी call रखता हूँ। Practice call यहाँ खत्म होती है।",
+    "fallback": "देखिए, समय बहुत कम है। आपको अभी फ़ैसला लेना होगा।"
+  },
+  "hinglish": {
+    "name": "Hinglish",
+    "prompt_name": "Hinglish: casual Hindi mixed with English words, Hindi in Devanagari and English words in Latin script",
+    "code": "hi-IN",
+    "tts_model": "bulbul:v4-flash",
+    "speaker": "simran_enhi_customer",
+    "translate_mode": "code-mixed",
+    "warning": "यह AI practice call है। Real OTP या account number कभी share मत करना।",
+    "closing": "Okay, मैं call end कर रहा हूँ। Practice call यहीं खत्म होती है।",
+    "fallback": "देखिए, time बहुत कम है। आपको अभी decide करना होगा।"
+  },
+  "ta-IN": {
+    "name": "Tamil",
+    "prompt_name": "Tamil, in its native script",
+    "code": "ta-IN",
+    "tts_model": "bulbul:v4-flash",
+    "speaker": "gokul_ta_narration",
+    "translate_mode": "modern-colloquial",
+    "warning": "இது ஒரு AI practice call. உண்மையான OTP அல்லது account number சொல்லாதீர்கள்.",
+    "closing": "சரி, நான் call-ஐ வைக்கிறேன். Practice call இத்துடன் முடிகிறது.",
+    "fallback": "பாருங்கள், நேரம் மிகக் குறைவு. நீங்கள் இப்போதே முடிவு செய்ய வேண்டும்."
+  },
+  "bn-IN": {
+    "name": "Bengali",
+    "prompt_name": "Bengali, in its native script",
+    "code": "bn-IN",
+    "tts_model": "bulbul:v3",
+    "speaker": "ishita",
+    "translate_mode": "modern-colloquial",
+    "warning": "এটি একটি AI practice call। আসল OTP বা account number কখনও বলবেন না।",
+    "closing": "ঠিক আছে, আমি call রাখছি। Practice call এখানেই শেষ।",
+    "fallback": "দেখুন, সময় খুব কম। আপনাকে এখনই সিদ্ধান্ত নিতে হবে।"
+  }
+}

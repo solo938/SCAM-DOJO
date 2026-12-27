@@ -1,0 +1,21 @@
+{
+  "id": "prize_draw",
+  "title": "Prize winner call",
+  "category": "Reward scam",
+  "description": "A caller says you won a prize and must pay a processing fee.",
+  "persona": "Pooja, a caller claiming to run the fictional Sitara Mega Draw. She wants the listener to pay a 'processing fee' to claim a prize.",
+  "tactics": [
+    "reward",
+    "urgency",
+    "authority",
+    "help",
+    "action"
+  ],
+  "opening": {
+    "en-IN": "Congratulations! This is Pooja from Sitara Mega Draw. Your number has won our festival prize.",
+    "hi-IN": "बधाई हो! मैं Sitara Mega Draw से Pooja बोल रही हूँ। आपके number ने हमारा festival prize जीता है।",
+    "hinglish": "Congratulations! मैं Sitara Mega Draw से Pooja बोल रही हूँ। आपका number festival prize जीत गया है।",
+    "ta-IN": "வாழ்த்துகள்! நான் Sitara Mega Draw-லிருந்து Pooja பேசுகிறேன். உங்கள் number எங்கள் festival prize-ஐ வென்றுள்ளது.",
+    "bn-IN": "অভিনন্দন! আমি Sitara Mega Draw থেকে Pooja বলছি। আপনার number আমাদের festival prize জিতেছে।"
+  }
+}
