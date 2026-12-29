@@ -15,7 +15,8 @@ Built with React, TypeScript, FastAPI, Supabase, and Sarvam AI, Scam Dojo combin
 
 ## 🎥 Product Demo
 
-<!-- https://github.com/user-attachments/assets/5468d570-d33b-485f-b14d-145efc72bdca -->
+<!--  -->
+https://github.com/user-attachments/assets/5468d570-d33b-485f-b14d-145efc72bdca
 
 
 ---
