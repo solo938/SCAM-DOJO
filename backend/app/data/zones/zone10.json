@@ -1,0 +1,38 @@
+{
+  "id": 10,
+  "slug": "final-defence-arena",
+  "icon": "Swords",
+  "level": "Expert",
+  "xp": 250,
+  "title": {"en-IN": "Advanced Final Defence Arena", "hi-IN": "उन्नत अंतिम रक्षा अखाड़ा", "ta-IN": "மேம்பட்ட இறுதி பாதுகாப்பு அரங்கம்"},
+  "summary": {"en-IN": "Combine every skill against multi-stage blended scams.", "hi-IN": "बहु-चरणीय मिश्रित स्कैम के ख़िलाफ़ सभी कौशल मिलाएँ।", "ta-IN": "பல்நிலை கலப்பு மோசடிகளுக்கு எதிராக அனைத்து திறன்களையும் இணைக்கவும்."},
+  "lessons": [
+    {"id": "z10-l1", "title": {"en-IN": "Blended attack chains", "hi-IN": "मिश्रित हमला श्रृंखलाएँ", "ta-IN": "கலப்பு தாக்குதல் சங்கிலிகள்"}, "body": "Modern scams chain channels: a fake SMS creates urgency, a call supplies authority, a WhatsApp link delivers a mock payment page, and an 'agent' coaches the victim through UPI PIN entry.", "example": "KYC SMS → bank-support call → 'official update' APK → collect request for ₹25,000."},
+    {"id": "z10-l2", "title": {"en-IN": "The three-line defence script", "hi-IN": "तीन-पंक्ति रक्षा स्क्रिप्ट", "ta-IN": "மூன்று வரி பாதுகாப்பு சுருக்கம்"}, "body": "Memorise: (1) 'I do not share codes, PINs or ID documents.' (2) 'I will end this call and verify on my official app.' (3) 'I will report this number.' Repeat calmly; do not debate the story.", "example": "Faced with a polite, well-informed 'bank manager', repeat the same three lines and hang up."},
+    {"id": "z10-l3", "title": {"en-IN": "Incident response if you slipped", "hi-IN": "गलती हो जाने पर तुरंत कार्रवाई", "ta-IN": "தவறு நேர்ந்தால் உடனடி நடவடிக்கை"}, "body": "If you entered a PIN, shared an OTP or paid: freeze cards/UPI immediately, call your bank's official fraud line, change passwords from a clean device, file a report at cybercrime.gov.in or 1930, and preserve messages as evidence.", "example": "Within 5 minutes of an unauthorized debit: UPI/bank fraud reporting + 1930 + written complaint."}
+  ],
+  "warning_signs": [
+    "A story that changes channels from SMS to call to WhatsApp",
+    "Multiple 'departments' or 'officers' put on the line",
+    "Any step that asks for money to unlock, verify or reverse money",
+    "A scripted demand to stay on the phone and act immediately",
+    "Instructions to hide the call from family or bank staff"
+  ],
+  "simulation": {
+    "kind": "whatsapp",
+    "title": "Final blended simulation: the KYC + refund chain",
+    "sender": "Neel Sagar Bank Support (spoofed display name)",
+    "body": "'Your KYC is suspended. Our manager is calling you now. Also, a ₹4,999 refund was sent by mistake — to return it, install the verification app and approve our collect request with your UPI PIN.'",
+    "choices": [
+      {"id": "all", "label": "Follow all steps quickly to settle both issues", "safe": false, "xp": 0, "feedback": "Unsafe. This chain combines impersonation, malware and a UPI collect debit."},
+      {"id": "end", "label": "End all contact and verify only via the official bank app", "safe": true, "xp": 50, "feedback": "Perfect. Breaking the chain at the first channel stops every downstream trap."},
+      {"id": "report", "label": "Report the number and message, then check my account alerts", "safe": true, "xp": 50, "feedback": "Excellent — reporting plus self-verification is complete defence."},
+      {"id": "negotiate", "label": "Ask them to prove they are real and keep them talking", "safe": false, "xp": 0, "feedback": "Unsafe. Engaging gives attackers more time and personal details; end the contact instead."}
+    ]
+  },
+  "quiz": [
+    {"id": "z10-q1", "question": "What links the channels in a blended scam?", "options": [{"id": "a", "text": "A single consistent, verifiable story"}, {"id": "b", "text": "Urgency and a demand to move money or install software"}, {"id": "c", "text": "A government certificate"}], "answer": "b", "explanation": "The constant is pressure toward an irreversible action."},
+    {"id": "z10-q2", "question": "Which response works against almost every social-engineering script?", "options": [{"id": "a", "text": "Debating the caller's story"}, {"id": "b", "text": "End contact, then verify independently on a trusted channel"}, {"id": "c", "text": "Asking for their supervisor"}], "answer": "b", "explanation": "Independent verification removes the attacker's control of the narrative."},
+    {"id": "z10-q3", "question": "If you already entered your UPI PIN on a fake request, what is the first action?", "options": [{"id": "a", "text": "Wait to see if money comes back"}, {"id": "b", "text": "Immediately use the bank's official fraud channel to block/report the debit"}, {"id": "c", "text": "Delete the messages"}], "answer": "b", "explanation": "Fast reporting maximises the chance of freezing funds; keep messages as evidence."}
+  ]
+}

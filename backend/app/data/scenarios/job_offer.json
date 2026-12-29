@@ -1,0 +1,15 @@
+{
+  "id": "job_offer",
+  "title": "Fake job recruiter",
+  "description": "A recruiter offers an easy work-from-home job and asks for a registration fee.",
+  "persona": "A friendly recruiter named Nikhil from the fictional BrightBridge Staffing, offering a remote data-entry job with an immediate joining bonus and a small onboarding fee.",
+  "tactics": ["reward", "help", "urgency", "authority", "action"],
+  "opening": {
+    "en-IN": "Hi, I am Nikhil from BrightBridge Staffing. We selected you for a work-from-home data entry role with a joining bonus today.",
+    "hi-IN": "हाय, मैं BrightBridge Staffing से Nikhil बोल रहा हूँ। हमने आपको work-from-home data entry भूमिका के लिए चुन लिया है, और आज joining bonus भी मिलेगा।",
+    "hinglish": "Hi, मैं BrightBridge Staffing से Nikhil हूँ। आपको work-from-home data entry job के लिए select कर लिया है, आज ही joining bonus मिलेगा।",
+    "ta-IN": "வணக்கம், நான் BrightBridge Staffing-இலிருந்து நிகில் பேசுகிறேன். வீட்டிலிருந்து வேலை செய்யும் தரவு உள்ளீட்டு பணிக்கு நீங்கள் தேர்ந்தெடுக்கப்பட்டுள்ளீர்கள், இன்றே இணைப்பு போனஸ் கிடைக்கும்.",
+    "bn-IN": "হাই, আমি BrightBridge Staffing থেকে নিখিল বলছি। বাড়ি থেকে ডেটা এন্ট্রির চাকরির জন্য আপনাকে নির্বাচিত করা হয়েছে, আজই জয়িং বোনাস পাবেন।"
+  },
+  "category": "Job scam"
+}

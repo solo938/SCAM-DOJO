@@ -1,0 +1,38 @@
+{
+  "id": 6,
+  "slug": "aadhaar-pan-govt-id-fraud",
+  "icon": "IdCard",
+  "level": "Intermediate",
+  "xp": 160,
+  "title": {"en-IN": "Aadhaar, PAN & government ID fraud", "hi-IN": "आधार, PAN और सरकारी पहचान धोखाधड़ी", "ta-IN": "ஆதார், PAN மற்றும் அரசு அடையாள மோசடி"},
+  "summary": {"en-IN": "Stop ID-theft chains before they open accounts in your name.", "hi-IN": "आपके नाम पर खाते खुलने से पहले पहचान-चोरी की श्रृंखला रोकें।", "ta-IN": "உங்கள் பெயரில் கணக்குகள் திறக்கப்படுவதற்கு முன் அடையாளத் திருட்டைத் தடுக்கவும்."},
+  "lessons": [
+    {"id": "z6-l1", "title": {"en-IN": "Why scammers want ID numbers", "hi-IN": "धोखेबाज़ों को आईडी नंबर क्यों चाहिए", "ta-IN": "ஏமாற்றாளர்களுக்கு அடையாள எண்கள் ஏன் தேவை"}, "body": "Aadhaar, PAN, date of birth and a photograph are enough to impersonate you for SIM issuance, mule bank accounts, loan applications and KYC updates. Treat them like cash.", "example": "'For your subsidy, confirm your Aadhaar last 8 digits and PAN' — this is a data-harvesting call, not a benefit."},
+    {"id": "z6-l2", "title": {"en-IN": "Masking and official verification", "hi-IN": "मास्किंग और आधिकारिक सत्यापन", "ta-IN": "மறைத்தல் மற்றும் அதிகாரப்பூர்வ சரிபார்ப்பு"}, "body": "Use masked Aadhaar (showing only the last 4 digits) wherever accepted, and verify via official portals/apps you reach directly. Never send full ID scans over WhatsApp to an unsolicited contact.", "example": "A 'KYC agent' asking for a clear photo of both sides of your Aadhaar and a selfie holding it."},
+    {"id": "z6-l3", "title": {"en-IN": "Checking for misuse", "hi-IN": "दुरुपयोग की जाँच", "ta-IN": "தவறான பயன்பாட்டைச் சரிபார்க்கிறது"}, "body": "Periodically check your credit report, linked mobile numbers and bank KYC details. Unexpected credit enquiries, new SIMs or unknown accounts are early signs of identity misuse.", "example": "A loan rejection email for a loan you never applied for — investigate immediately and dispute."}
+  ],
+  "warning_signs": [
+    "Unsolicited requests for full Aadhaar or PAN",
+    "Requests for a selfie holding an ID document",
+    "Subsidy, pension or KYC 'verification' via WhatsApp",
+    "Unknown credit enquiries or new accounts in your name",
+    "Pressure to share ID details to 'avoid account closure'"
+  ],
+  "simulation": {
+    "kind": "email",
+    "title": "The Aadhaar re-verification notice",
+    "sender": "govt-id-update@aadhaarhelpdesk.example",
+    "body": "Subject: MANDATORY Aadhaar Re-verification — Suspension in 24 hours. Reply with a clear photo of your Aadhaar card, PAN and a selfie holding both to avoid suspension of your bank account and ration card.",
+    "choices": [
+      {"id": "reply", "label": "Reply with the photos to avoid suspension", "safe": false, "xp": 0, "feedback": "Unsafe. Government agencies do not collect full ID scans and selfies over unsolicited email."},
+      {"id": "ignore", "label": "Delete and do not reply", "safe": true, "xp": 40, "feedback": "Correct. No reply means no data handed to the attacker."},
+      {"id": "official", "label": "Check my status only on the official UIDAI / bank portal", "safe": true, "xp": 40, "feedback": "Good. Always reach official portals by typing the address or using the official app."},
+      {"id": "mask", "label": "Send only the last 4 digits to be safe", "safe": false, "xp": 0, "feedback": "Still unsafe — you are confirming your identity and that the address is live."}
+    ]
+  },
+  "quiz": [
+    {"id": "z6-q1", "question": "What can a leaked Aadhaar + PAN + DOB enable?", "options": [{"id": "a", "text": "Faster OTP delivery"}, {"id": "b", "text": "Impersonation for accounts, SIMs or loans"}, {"id": "c", "text": "Higher credit score"}], "answer": "b", "explanation": "These are the core KYC fields used to open accounts in your name."},
+    {"id": "z6-q2", "question": "Which ID format is safer to share when masked is accepted?", "options": [{"id": "a", "text": "Full Aadhaar photocopy"}, {"id": "b", "text": "Masked Aadhaar showing only last 4 digits"}, {"id": "c", "text": "Selfie holding the original"}], "answer": "b", "explanation": "Masking limits the data exposed if the document leaks."},
+    {"id": "z6-q3", "question": "What is an early warning sign of identity misuse?", "options": [{"id": "a", "text": "A credit enquiry you never made"}, {"id": "b", "text": "A calendar reminder"}, {"id": "c", "text": "A software update"}], "answer": "a", "explanation": "Unauthorised credit checks often precede fraudulent loans."}
+  ]
+}

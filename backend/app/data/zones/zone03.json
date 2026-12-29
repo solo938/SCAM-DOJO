@@ -1,0 +1,38 @@
+{
+  "id": 3,
+  "slug": "card-fraud",
+  "icon": "CreditCard",
+  "level": "Beginner",
+  "xp": 130,
+  "title": {"en-IN": "Debit & credit card fraud", "hi-IN": "डेबिट और क्रेडिट कार्ड धोखाधड़ी", "ta-IN": "டெபிட் மற்றும் கிரெடிட் அட்டை மோசடி"},
+  "summary": {"en-IN": "Protect card numbers, CVV and expiry from skimmers and social engineers.", "hi-IN": "कार्ड नंबर, CVV और एक्सपायरी को स्किमर और सोशल इंजीनियरिंग से बचाएँ।", "ta-IN": "அட்டை எண், CVV மற்றும் காலாவதி தேதியை ஏமாற்றுகளிடமிருந்து பாதுகாக்கவும்."},
+  "lessons": [
+    {"id": "z3-l1", "title": {"en-IN": "CVV, OTP and the 'test charge'", "hi-IN": "CVV, OTP और 'टेस्ट चार्ज'", "ta-IN": "CVV, OTP மற்றும் 'சோதனை கட்டணம்'"}, "body": "A caller claiming to 'block a fraudulent transaction' or 'upgrade your credit limit' often asks for the 3-digit CVV and an OTP to 'verify'. Those two pieces authorise card-not-present payments.", "example": "'To cancel the ₹8,999 charge, read me the three digits on the back of your card.'"},
+    {"id": "z3-l2", "title": {"en-IN": "Skimming, shimming and shoulder surfing", "hi-IN": "स्किमिंग, शिमिंग और शोल्डर सर्फ़िंग", "ta-IN": "ஸ்கிம்மிங், ஷிம்மிங் மற்றும் தோள்பட்டை பார்வை"}, "body": "Card readers at ATMs and petrol pumps can be fitted with skimmers or overlays. Cover the keypad when entering your PIN and prefer chip/contactless or UPI at trusted terminals.", "example": "An ATM card slot that looks slightly loose or has an extra plastic bezel around it."},
+    {"id": "z3-l3", "title": {"en-IN": "Card controls and rapid response", "hi-IN": "कार्ड कंट्रोल और तुरंत कार्रवाई", "ta-IN": "அட்டை கட்டுப்பாடுகள் மற்றும் விரைவான நடவடிக்கை"}, "body": "Most bank apps let you freeze a card, set contactless/international/online limits and dispute a transaction instantly. Speed matters: report an unfamiliar charge within the bank's dispute window.", "example": "A ₹10 'authorisation test' followed by a ₹12,000 charge five minutes later — freeze first, investigate second."}
+  ],
+  "warning_signs": [
+    "Anyone asking for CVV, full card number or card PIN",
+    "An 'upgrade' or 'block charge' call that needs an OTP",
+    "Unusual card slot or keypad overlay at an ATM",
+    "Small unknown authorisation test before a larger debit",
+    "Caller discourages you from checking your own bank app"
+  ],
+  "simulation": {
+    "kind": "call",
+    "title": "The fraudulent card charge",
+    "sender": "Card Security Desk (incoming call)",
+    "body": "'We blocked a ₹9,800 transaction on your card. To confirm it was not you and restore the card, tell me your card number, expiry and CVV, then read the OTP I am sending.'",
+    "choices": [
+      {"id": "read", "label": "Read the card details so they can block the charge", "safe": false, "xp": 0, "feedback": "Unsafe. A real bank already has your card number and will never ask for CVV or OTP to block a charge."},
+      {"id": "hangup", "label": "Hang up and open the bank app / official helpline", "safe": true, "xp": 40, "feedback": "Correct. Verify in your own app or call the number on the back of the card."},
+      {"id": "freeze", "label": "Freeze the card in the bank app and check statements", "safe": true, "xp": 40, "feedback": "Excellent — freezing limits further loss while you verify the claim."},
+      {"id": "otp", "label": "Share only the OTP, not the CVV", "safe": false, "xp": 0, "feedback": "Unsafe. An OTP can authorise a payment or card activation on its own."}
+    ]
+  },
+  "quiz": [
+    {"id": "z3-q1", "question": "Which detail should you NEVER give on an unsolicited call?", "options": [{"id": "a", "text": "CVV"}, {"id": "b", "text": "Your first name"}, {"id": "c", "text": "Whether you use that bank"}], "answer": "a", "explanation": "CVV plus card number enables online fraud."},
+    {"id": "z3-q2", "question": "What is the safest first action when you see an unknown ₹10 card charge?", "options": [{"id": "a", "text": "Ignore it"}, {"id": "b", "text": "Freeze the card and check with the bank's official app"}, {"id": "c", "text": "Call the number in an SMS about the charge"}], "answer": "b", "explanation": "Small test charges often precede larger fraud."},
+    {"id": "z3-q3", "question": "Why cover the keypad at an ATM?", "options": [{"id": "a", "text": "To keep hands warm"}, {"id": "b", "text": "To defeat shoulder surfing and hidden cameras"}, {"id": "c", "text": "To speed up the transaction"}], "answer": "b", "explanation": "PIN observation is a common low-tech theft method."}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": 4,
+  "slug": "internet-banking-ato",
+  "icon": "Landmark",
+  "level": "Intermediate",
+  "xp": 150,
+  "title": {"en-IN": "Internet banking & account takeover", "hi-IN": "इंटरनेट बैंकिंग और अकाउंट टेकओवर", "ta-IN": "இணைய வங்கி மற்றும் கணக்கு கைப்பற்றல்"},
+  "summary": {"en-IN": "Recognise credential stuffing, session hijack and fake banking portals.", "hi-IN": "क्रेडेंशियल स्टफ़िंग, सेशन हाइजैक और नकली बैंकिंग पोर्टल पहचानें।", "ta-IN": "கடவுச்சொல் மறுபயன்பாடு, அமர்வு கைப்பற்றல் மற்றும் போலி வங்கி தளங்களைக் கண்டறியுங்கள்."},
+  "lessons": [
+    {"id": "z4-l1", "title": {"en-IN": "Credential stuffing & password reuse", "hi-IN": "क्रेडेंशियल स्टफ़िंग और पासवर्ड पुनः उपयोग", "ta-IN": "கடவுச்சொல் மறுபயன்பாடு"}, "body": "When one website leaks a password, bots try the same email/password on banks and payment apps. Reusing a password turns one breach into an account takeover.", "example": "A gaming forum breach exposes 'priya@email.com:Summer2024'; a bot logs into her banking portal with the same pair."},
+    {"id": "z4-l2", "title": {"en-IN": "Fake banking portals & session theft", "hi-IN": "नकली बैंकिंग पोर्टल और सेशन चोरी", "ta-IN": "போலி வங்கி தளங்கள் மற்றும் அமர்வு திருட்டு"}, "body": "Phishing pages mirror the real login screen and relay your credentials and OTP live to the attacker (adversary-in-the-middle). Never log in from a link in a message; type the address or use the official app.", "example": "A search ad for 'Neel Sagar Bank netbanking' leads to neelsagar-secure-login.example."},
+    {"id": "z4-l3", "title": {"en-IN": "Device, session and beneficiary hygiene", "hi-IN": "डिवाइस, सेशन और बेनिफिशियरी सफ़ाई", "ta-IN": "சாதனம், அமர்வு மற்றும் பயனாளர் பட்டியல் பராமரிப்பு"}, "body": "Review active devices and logged-in sessions monthly, remove unknown beneficiaries immediately, and enable transaction alerts so unauthorised transfers are visible at once.", "example": "An 'active device' in another city you do not recognise — log out all sessions and change your password from a clean device."}
+  ],
+  "warning_signs": [
+    "Login page reached via an SMS, email or ad link",
+    "Unexpected 'new device login' or password-change alert",
+    "Beneficiary added that you do not recognise",
+    "Password shared across shopping and banking accounts",
+    "Browser shows a certificate warning or a slightly different domain"
+  ],
+  "simulation": {
+    "kind": "website",
+    "title": "Sponsored 'netbanking' login page",
+    "sender": "https://neelsagar-netbanking-secure.example/login",
+    "body": "A search result at the top of Google titled 'Neel Sagar Bank — Official NetBanking Login'. The page looks identical to your bank, but the URL has an extra '-secure' and is not your bookmarked domain.",
+    "choices": [
+      {"id": "login", "label": "Log in quickly since it is the first search result", "safe": false, "xp": 0, "feedback": "Unsafe. Sponsored lookalike domains harvest login IDs, passwords and OTPs in real time."},
+      {"id": "bookmark", "label": "Close it and use my saved bookmark / official bank app", "safe": true, "xp": 40, "feedback": "Correct. Bookmarks and installed apps bypass search-engine spoofing entirely."},
+      {"id": "checkurl", "label": "Inspect the URL carefully and report the ad", "safe": true, "xp": 40, "feedback": "Good. Checking the exact domain before typing a password is the key habit."},
+      {"id": "partial", "label": "Enter only my user ID to see if it recognises me", "safe": false, "xp": 0, "feedback": "Unsafe. Even a user ID plus a live OTP prompt can be used in an account-takeover chain."}
+    ]
+  },
+  "quiz": [
+    {"id": "z4-q1", "question": "What risk does reusing a password create?", "options": [{"id": "a", "text": "Faster login"}, {"id": "b", "text": "One site breach can unlock your bank account"}, {"id": "c", "text": "Higher transaction limits"}], "answer": "b", "explanation": "Bots automate credential stuffing across popular services."},
+    {"id": "z4-q2", "question": "An adversary-in-the-middle phishing page can bypass which protection?", "options": [{"id": "a", "text": "Reading the page design"}, {"id": "b", "text": "A one-time OTP entered on that fake page"}, {"id": "c", "text": "Having a long password"}], "answer": "b", "explanation": "The fake page relays your OTP to the real site within seconds; this is why origin matters."},
+    {"id": "z4-q3", "question": "What should you do about an active device you do not recognise?", "options": [{"id": "a", "text": "Wait a week"}, {"id": "b", "text": "Log out all sessions, reset password and alert the bank"}, {"id": "c", "text": "Install a cleaner app from a link"}], "answer": "b", "explanation": "Immediate session revocation cuts off attacker access."}
+  ]
+}

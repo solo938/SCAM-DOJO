@@ -1,6 +1,6 @@
 {
   "id": "bank_kyc",
-  "title": "Bank KYC expiry",
+  "title": "Fake bank support & KYC expiry",
   "description": "A caller says your bank account will be blocked today.",
   "persona": "Ravi, a caller claiming to be from the fictional Neel Sagar Bank. He wants the listener to read out a one-time code to 'update KYC'.",
   "tactics": [

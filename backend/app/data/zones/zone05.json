@@ -1,0 +1,38 @@
+{
+  "id": 5,
+  "slug": "otp-2fa-defence",
+  "icon": "KeyRound",
+  "level": "Intermediate",
+  "xp": 150,
+  "title": {"en-IN": "OTP, 2FA & authentication pressure", "hi-IN": "OTP, 2FA और प्रमाणीकरण दबाव", "ta-IN": "OTP, 2FA மற்றும் அங்கீகார அழுத்தம்"},
+  "summary": {"en-IN": "Know why a one-time password must never leave your screen.", "hi-IN": "समझें कि एक-बार का पासवर्ड आपकी स्क्रीन से कभी क्यों न बाहर जाए।", "ta-IN": "ஒருமுறை கடவுச்சொல் உங்கள் திரையை விட்டு ஒருபோதும் வெளியேறக்கூடாது என்பதை அறியுங்கள்."},
+  "lessons": [
+    {"id": "z5-l1", "title": {"en-IN": "OTP means 'only the user types it'", "hi-IN": "OTP का अर्थ है 'केवल उपयोगकर्ता ही दर्ज करे'", "ta-IN": "OTP என்பது 'பயனர் மட்டுமே உள்ளிட வேண்டும்' என்பதாகும்"}, "body": "An OTP proves possession of your phone to the service you are transacting with. Reading it to a caller hands them that proof. No bank, courier, police officer or tech support agent needs your OTP.", "example": "'I am initiating a refund; read me the 6-digit code that just arrived' — the code actually authorises a debit."},
+    {"id": "z5-l2", "title": {"en-IN": "SIM swap & call-forwarding diversion", "hi-IN": "सिम स्वैप और कॉल फ़ॉरवर्डिंग डायवर्शन", "ta-IN": "சிம் மாற்றம் மற்றும் அழைப்பு forwards மோசடி"}, "body": "If OTPs suddenly stop arriving, or your SIM shows 'No Service' unexpectedly, someone may have ported your number or diverted calls. Contact the carrier and bank immediately from another device.", "example": "Several missed calls from an unknown number followed by loss of signal, then a large debit alert."},
+    {"id": "z5-l3", "title": {"en-IN": "Stronger factors: app-based approvals & passkeys", "hi-IN": "मज़बूत कारक: ऐप अनुमोदन और पासकी", "ta-IN": "வலுவான காரணிகள்: செயலி ஒப்புதல் மற்றும் பாஸ்கீ"}, "body": "In-app approvals that show the exact amount and payee, and device-bound passkeys, resist phishing better than SMS codes. Always read the approval screen: decline anything you did not initiate.", "example": "An app prompt asking to approve a ₹14,500 payment to 'R. Kumar' while you are on a 'KYC verification' call."}
+  ],
+  "warning_signs": [
+    "A caller asks you to read, forward or type an OTP",
+    "Unexpected OTP when you are not transacting",
+    "Sudden loss of mobile signal or 'SIM swapped' notice",
+    "Approval prompt showing an amount or payee you do not recognise",
+    "Someone tells you the OTP is for 'cancelling' or 'reversing' a charge"
+  ],
+  "simulation": {
+    "kind": "call",
+    "title": "The 'stuck payment' OTP request",
+    "sender": "Dev, PayBridge Helpdesk",
+    "body": "'Your ₹250 payment is stuck. I have triggered a release code; please read out the six digits that just came to your phone so I can credit it back.'",
+    "choices": [
+      {"id": "read", "label": "Read the six digits aloud", "safe": false, "xp": 0, "feedback": "Unsafe. That code authorises a transaction on your account. Reading it gives the attacker control."},
+      {"id": "refuse", "label": "Say 'I never share OTPs' and end the call", "safe": true, "xp": 40, "feedback": "Correct. A firm refusal and immediate hang-up is the strongest response."},
+      {"id": "inspect", "label": "Look at my own bank app to see what the code is for", "safe": true, "xp": 40, "feedback": "Good. The app shows the real transaction behind any approval prompt."},
+      {"id": "sms", "label": "Forward the SMS to their 'verification number'", "safe": false, "xp": 0, "feedback": "Unsafe. Forwarding an OTP is the same as telling them the code."}
+    ]
+  },
+  "quiz": [
+    {"id": "z5-q1", "question": "Who should ever type your banking OTP?", "options": [{"id": "a", "text": "Bank support on a call"}, {"id": "b", "text": "Only you, inside the official app or site you initiated"}, {"id": "c", "text": "A courier agent"}], "answer": "b", "explanation": "An OTP proves your presence to the service — never relay it."},
+    {"id": "z5-q2", "question": "Your phone suddenly has 'No Service' and you did not change SIM. What should you suspect?", "options": [{"id": "a", "text": "Normal network maintenance"}, {"id": "b", "text": "Possible SIM swap or call diversion"}, {"id": "c", "text": "Low battery"}], "answer": "b", "explanation": "Contact your carrier and bank from another device immediately."},
+    {"id": "z5-q3", "question": "An in-app approval prompt shows a payee you do not know. What do you do?", "options": [{"id": "a", "text": "Approve to be helpful"}, {"id": "b", "text": "Deny it and check your account"}, {"id": "c", "text": "Ignore it"}], "answer": "b", "explanation": "Deny any approval you did not initiate yourself."}
+  ]
+}

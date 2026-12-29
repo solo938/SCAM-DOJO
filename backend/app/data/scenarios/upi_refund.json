@@ -1,6 +1,6 @@
 {
   "id": "upi_refund",
-  "title": "UPI refund trap",
+  "title": "UPI payment fraud & refund trick",
   "category": "Digital payments",
   "description": "A caller says a refund is waiting if you approve a request.",
   "persona": "Anil, a caller claiming to be from the fictional PaisaPul payment app. He wants the listener to approve a collect request and enter their PIN to 'receive' a refund.",

@@ -1,0 +1,38 @@
+{
+  "id": 8,
+  "slug": "investment-job-scams",
+  "icon": "TrendingUp",
+  "level": "Advanced",
+  "xp": 180,
+  "title": {"en-IN": "Investment, financial & job scams", "hi-IN": "निवेश, वित्तीय और नौकरी धोखाधड़ी", "ta-IN": "முதலீடு, நிதி மற்றும் வேலை மோசடிகள்"},
+  "summary": {"en-IN": "Reject guaranteed returns, mule-account work and upfront fees.", "hi-IN": "गारंटीड रिटर्न, म्यूल-अकाउंट काम और अग्रिम शुल्क को अस्वीकार करें।", "ta-IN": "உறுதியான வருவாய், மியூல் கணக்கு வேலை மற்றும் முன்பணக் கட்டணத்தை நிராகரிக்கவும்."},
+  "lessons": [
+    {"id": "z8-l1", "title": {"en-IN": "Guaranteed returns & fake trading apps", "hi-IN": "गारंटीड रिटर्न और नकली ट्रेडिंग ऐप", "ta-IN": "உறுதியான வருவாய் மற்றும் போலி வர்த்தக செயலி"}, "body": "No one can guarantee doubling money in days. Fake investment dashboards display invented profits to encourage larger deposits, then block withdrawals and demand a 'tax' or 'unlock fee'.", "example": "'Double your money in 7 days in our private pool — start with ₹5,000 today.'"},
+    {"id": "z8-l2", "title": {"en-IN": "Easy jobs, task scams and mule accounts", "hi-IN": "आसान नौकरी, टास्क स्कैम और म्यूल खाते", "ta-IN": "எளிதான வேலை, பணி மோசடி மற்றும் மியூல் கணக்குகள்"}, "body": "Offers of quick data-entry or 'rate products' work start with small payouts, then ask for deposits or ask you to receive and forward money. Letting someone use your account for money movement can make you legally liable.", "example": "'Your joining bonus is ready; pay ₹999 registration and receive transfers into your account to process them.'"},
+    {"id": "z8-l3", "title": {"en-IN": "Due diligence before any transfer", "hi-IN": "किसी भी ट्रांसफ़र से पहले जाँच-पड़ताल", "ta-IN": "எந்தப் பணப் பரிமாற்றத்திற்கும் முன் சரிபார்ப்பு"}, "body": "Verify registration with the appropriate regulator (SEBI for securities, RBI for banks/NBFCs), read independent reviews, and never pay a fee to collect a prize, job or refund.", "example": "Checking the regulator's official register before installing an 'investment advisor' app from a link."}
+  ],
+  "warning_signs": [
+    "Guaranteed or unusually high returns with no risk",
+    "Upfront registration, processing or 'release' fee",
+    "Profits shown only inside an unknown app or dashboard",
+    "Withdrawal blocked unless you pay another charge",
+    "Being asked to receive and pass on third-party money"
+  ],
+  "simulation": {
+    "kind": "whatsapp",
+    "title": "Work-from-home 'task' offer",
+    "sender": "+91 98XXX XXX21 (unknown)",
+    "body": "Hi! Selected for part-time product rating work. Earn ₹300 per task. First task is prepaid: pay ₹1,499 to unlock 10 bonus tasks and get your ₹5,000 joining bonus today. Limited slots!",
+    "choices": [
+      {"id": "pay", "label": "Pay ₹1,499 to unlock the tasks", "safe": false, "xp": 0, "feedback": "Unsafe. Upfront fees to get a job or bonus are a hallmark of task scams."},
+      {"id": "block", "label": "Do not engage; block and report the number", "safe": true, "xp": 40, "feedback": "Correct. Legitimate employers never charge candidates to start work."},
+      {"id": "check", "label": "Search the company name and verify independently", "safe": true, "xp": 40, "feedback": "Good. Independent verification often reveals cloned websites and complaints."},
+      {"id": "bank", "label": "Give my bank details so they can credit the bonus", "safe": false, "xp": 0, "feedback": "Unsafe. This leads to mule-account use and account freezing."}
+    ]
+  },
+  "quiz": [
+    {"id": "z8-q1", "question": "A trading app shows 100% profit in a week. What should you conclude?", "options": [{"id": "a", "text": "Great opportunity"}, {"id": "b", "text": "Likely a fake dashboard designed to extract more deposits"}, {"id": "c", "text": "Ask for a bigger loan"}], "answer": "b", "explanation": "Guaranteed outsized returns are the defining red flag of investment fraud."},
+    {"id": "z8-q2", "question": "Why should you refuse to receive and forward money for a 'job'?", "options": [{"id": "a", "text": "It slows down the transfer"}, {"id": "b", "text": "Your account can be frozen and you may face legal action as a mule"}, {"id": "c", "text": "It uses extra data"}], "answer": "b", "explanation": "Mule accounts launder fraud proceeds and expose the account holder to criminal liability."},
+    {"id": "z8-q3", "question": "A withdrawal is blocked unless you pay a 'tax' upfront. What is this?", "options": [{"id": "a", "text": "Normal processing"}, {"id": "b", "text": "A secondary extraction scam"}, {"id": "c", "text": "Bank regulation"}], "answer": "b", "explanation": "Taxes are deducted from payouts, never paid separately to unlock them."}
+  ]
+}

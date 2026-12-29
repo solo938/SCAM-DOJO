@@ -1,0 +1,38 @@
+{
+  "id": 9,
+  "slug": "malware-privacy",
+  "icon": "ShieldAlert",
+  "level": "Advanced",
+  "xp": 180,
+  "title": {"en-IN": "Malware, spyware & privacy", "hi-IN": "मैलवेयर, स्पाइवेयर और गोपनीयता", "ta-IN": "தீம்பொருள், உளவு மென்பொருள் மற்றும் தனியுரிமை"},
+  "summary": {"en-IN": "Spot remote-access apps, malicious APKs and screen-reader abuse.", "hi-IN": "रिमोट-एक्सेस ऐप, दुर्भावनापूर्ण APK और स्क्रीन-रीडर दुरुपयोग पहचानें।", "ta-IN": "தொலைநிலை அணுகல் செயலிகள், தீங்கிழைக்கும் APK மற்றும் திரை வாசிப்பு துஷ்பிரயோகத்தைக் கண்டறியுங்கள்."},
+  "lessons": [
+    {"id": "z9-l1", "title": {"en-IN": "Remote access as a scam tool", "hi-IN": "स्कैम टूल के रूप में रिमोट एक्सेस", "ta-IN": "மோசடி கருவியாக தொலைநிலை அணுகல்"}, "body": "'Customer support' callers ask you to install screen-sharing or remote-control apps so they can 'fix' your phone. With that access they read OTPs, open your banking app and change settings.", "example": "'Install AnyDesk / a support app and give me the 9-digit code so I can reverse the charge.'"},
+    {"id": "z9-l2", "title": {"en-IN": "Sideloaded APKs & dangerous permissions", "hi-IN": "साइडलोडेड APK और खतरनाक अनुमतियाँ", "ta-IN": "வெளிப்புற APK மற்றும் ஆபத்தான அனுமதிகள்"}, "body": "Apps installed from SMS/WhatsApp links bypass store review. Accessibility, SMS, notification-read and overlay permissions let malware read OTPs and mimic login screens.", "example": "A 'bank update' APK asking for SMS, Accessibility and Draw Over Other Apps permissions."},
+    {"id": "z9-l3", "title": {"en-IN": "Containment & recovery", "hi-IN": "नियंत्रण और रिकवरी", "ta-IN": "கட்டுப்பாடு மற்றும் மீட்பு"}, "body": "If you installed a suspicious app: turn off the internet, revoke its permissions or uninstall it, change banking passwords from a clean device, freeze cards, and check for unauthorised UPI/beneficiaries.", "example": "Removing a screen-sharing app and revoking its Accessibility permission before calling the bank from another phone."}
+  ],
+  "warning_signs": [
+    "A caller asks you to install a support or screen-sharing app",
+    "An APK delivered by SMS, WhatsApp or a short link",
+    "Requests for Accessibility, SMS or notification-read permissions",
+    "An unexpected 'security certificate' or app asking to read your screen",
+    "Someone asks you to keep the screen unlocked during a call"
+  ],
+  "simulation": {
+    "kind": "sms",
+    "title": "The 'bank security update' APK",
+    "sender": "ALERT-BANK",
+    "body": "Security update required today. Install neelsagar-update.apk from https://bit.ly/ns-secure-24 and grant SMS + Accessibility access to keep your account protected.",
+    "choices": [
+      {"id": "install", "label": "Install the APK and grant the permissions", "safe": false, "xp": 0, "feedback": "Unsafe. SMS and Accessibility permissions are exactly what OTP-stealing malware needs."},
+      {"id": "store", "label": "Ignore the link; only use apps from the official app store", "safe": true, "xp": 40, "feedback": "Correct. Official stores and your bank's own listing are the only safe sources."},
+      {"id": "delete", "label": "Delete the SMS and report it as phishing", "safe": true, "xp": 40, "feedback": "Good. Reporting protects other customers."},
+      {"id": "partial", "label": "Install it but deny Accessibility", "safe": false, "xp": 0, "feedback": "Unsafe. A malicious APK can still abuse other permissions or hide icons."}
+    ]
+  },
+  "quiz": [
+    {"id": "z9-q1", "question": "Which permission is especially dangerous when granted to an unknown app?", "options": [{"id": "a", "text": "Camera flash"}, {"id": "b", "text": "Accessibility / notification read"}, {"id": "c", "text": "Vibration"}], "answer": "b", "explanation": "It can read OTP notifications and automate taps in banking apps."},
+    {"id": "z9-q2", "question": "A support caller asks you to share a screen-sharing code. What is happening?", "options": [{"id": "a", "text": " routine troubleshooting"}, {"id": "b", "text": "Likely an attempt to watch your OTPs and banking screens"}, {"id": "c", "text": "A free software upgrade"}], "answer": "b", "explanation": "Remote viewing gives the attacker live access to everything on your screen."},
+    {"id": "z9-q3", "question": "First step after installing a suspicious app?", "options": [{"id": "a", "text": "Keep using it to check"}, {"id": "b", "text": "Disconnect internet, uninstall/revoke permissions, change passwords from a clean device"}, {"id": "c", "text": "Grant more permissions so it works properly"}], "answer": "b", "explanation": "Containment first, then credential and money protection."}
+  ]
+}

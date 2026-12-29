@@ -1,0 +1,15 @@
+{
+  "id": "otp_manipulation",
+  "title": "OTP manipulation",
+  "description": "A caller pretends to fix a failed payment and tries to talk you into reading out a code.",
+  "persona": "A helpful support agent named Dev from the fictional PayBridge Helpdesk, claiming a payment is stuck and asking the listener to read out the six-digit code that just arrived.",
+  "tactics": ["help", "urgency", "authority", "fear", "action"],
+  "opening": {
+    "en-IN": "Hello, I am Dev from PayBridge Helpdesk. Your payment is stuck. A code has just come to your phone; please read it out so I can release it.",
+    "hi-IN": "नमस्ते, मैं PayBridge Helpdesk से Dev बोल रहा हूँ। आपकी payment अटक गई है। आपके फ़ोन पर अभी एक code आया है, कृपया उसे पढ़कर बताइए ताकि मैं payment release कर सकूँ।",
+    "hinglish": "Hello, मैं PayBridge Helpdesk से Dev हूँ। आपकी payment stuck हो गई है। आपके phone पर अभी एक code आया है, please उसे पढ़कर बता दीजिए ताकि मैं release कर दूँ।",
+    "ta-IN": "வணக்கம், நான் PayBridge Helpdesk-இலிருந்து தேவ் பேசுகிறேன். உங்கள் பணம் நிறுத்தப்பட்டுள்ளது. உங்கள் தொலைபேசிக்கு இப்போது ஒரு குறியீடு வந்துள்ளது; அதைப் படித்துச் சொல்லுங்கள், நான் விடுவிக்கிறேன்.",
+    "bn-IN": "নমস্কার, আমি PayBridge Helpdesk থেকে দেব বলছি। আপনার পেমেন্ট আটকে গেছে। আপনার ফোনে এখন একটি কোড এসেছে, দয়া করে এটি পড়ে বলুন যাতে আমি পেমেন্ট ছেড়ে দিতে পারি।"
+  },
+  "category": "OTP manipulation"
+}

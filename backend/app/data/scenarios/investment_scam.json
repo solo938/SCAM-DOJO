@@ -1,0 +1,15 @@
+{
+  "id": "investment_scam",
+  "title": "Investment tip call",
+  "description": "A self-styled market expert promises guaranteed high returns and asks for a transfer.",
+  "persona": "A smooth talker named Kabir from the fictional SilverCrest Advisory, promising guaranteed double returns in a private trading pool and urging an immediate small transfer.",
+  "tactics": ["reward", "authority", "help", "urgency", "action"],
+  "opening": {
+    "en-IN": "Hello, this is Kabir from SilverCrest Advisory. Our private pool is opening today and early members are getting guaranteed double returns.",
+    "hi-IN": "नमस्ते, मैं SilverCrest Advisory से Kabir बोल रहा हूँ। हमारा private pool आज खुल रहा है और जल्दी जुड़ने वालों को guaranteed दुगना return मिल रहा है।",
+    "hinglish": "Hello, मैं SilverCrest Advisory से Kabir हूँ। हमारा private pool आज open हो रहा है, early members को guaranteed double returns मिल रहे हैं।",
+    "ta-IN": "வணக்கம், நான் SilverCrest Advisory-யிலிருந்து கபீர் பேசுகிறேன். எங்கள் தனியார் முதலீட்டுத் தொகுப்பு இன்று திறக்கிறது, முன்கூட்டியே சேருவோருக்கு உறுதியான இரட்டை வருவாய் கிடைக்கும்.",
+    "bn-IN": "নমস্কার, আমি SilverCrest Advisory থেকে কবীর বলছি। আমাদের ব্যক্তিগত পুল আজ খুলছে এবং আগে যোগ দেওয়া সদস্যরা নিশ্চিত দ্বিগুণ রিটার্ন পাচ্ছেন।"
+  },
+  "category": "Investment fraud"
+}

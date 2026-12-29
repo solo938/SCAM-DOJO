@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from .api import health, insights, scenarios, sessions
+from .api import dojo, health, insights, scenarios, sessions, voice
 from .config import ROOT
 from .sarvam.client import SarvamError
 
@@ -26,6 +26,8 @@ app.include_router(health.router, prefix="/api")
 app.include_router(scenarios.router, prefix="/api")
 app.include_router(sessions.router, prefix="/api")
 app.include_router(insights.router, prefix="/api")
+app.include_router(voice.router, prefix="/api")
+app.include_router(dojo.router, prefix="/api")
 
 DIST = ROOT / "web" / "dist"
 if DIST.is_dir():

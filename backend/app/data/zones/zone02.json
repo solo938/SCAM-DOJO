@@ -1,0 +1,38 @@
+{
+  "id": 2,
+  "slug": "upi-payment-fraud",
+  "icon": "Smartphone",
+  "level": "Beginner",
+  "xp": 130,
+  "title": {"en-IN": "UPI & payment fraud", "hi-IN": "UPI और भुगतान धोखाधड़ी", "ta-IN": "UPI மற்றும் பணம் செலுத்தல் மோசடி"},
+  "summary": {"en-IN": "Understand collect requests, UPI PINs and refund traps.", "hi-IN": "कलेक्ट रिक्वेस्ट, UPI PIN और रिफंड जाल समझें।", "ta-IN": "கலெக்ட் கோரிக்கை, UPI PIN மற்றும் பணத்திருப்ப ஏமாற்றங்களைப் புரிந்துகொள்ளுங்கள்."},
+  "lessons": [
+    {"id": "z2-l1", "title": {"en-IN": "Collect request vs. receiving money", "hi-IN": "कलेक्ट रिक्वेस्ट बनाम पैसे लेना", "ta-IN": "கலெக்ட் கோரிக்கை எதிராக பணம் பெறுதல்"}, "body": "To receive money on UPI you only share your UPI ID or QR code. You never enter your UPI PIN to receive money. A 'collect request' asks you to approve an outgoing debit; entering your PIN authorises payment from your account.", "example": "A caller says 'I am sending you a refund, approve the request and enter your PIN.' That is a debit, not a refund."},
+    {"id": "z2-l2", "title": {"en-IN": "Refund and cashback traps", "hi-IN": "रिफंड और कैशबैक जाल", "ta-IN": "பணத்திருப்பு மற்றும் கேஷ்பேக் ஏமாற்று"}, "body": "Fraudsters call after a failed payment or a fake delivery, offer a refund, and send a collect request or a 'refund link'. The refund is actually a fresh charge.", "example": "'Your ₹49 courier fee failed. Approve this ₹4,999 request to receive the refund.'"},
+    {"id": "z2-l3", "title": {"en-IN": "QR scams and fake merchant screens", "hi-IN": "QR जाल और नकली मर्चेंट स्क्रीन", "ta-IN": "QR மோசடி மற்றும் போலி வணிகத் திரை"}, "body": "Scanning a QR code can open a payment page pre-filled with an attacker's amount and payee. Always read the payee name, amount and note before entering your UPI PIN.", "example": "A 'free prize' QR that opens a payment request for ₹2,000 to 'QuickPay Merchant'."}
+  ],
+  "warning_signs": [
+    "Being asked to enter a UPI PIN to receive money",
+    "A collect request arriving during a 'refund' conversation",
+    "Payee name different from the advertised company",
+    "Small test payment requested before a large refund or prize",
+    "Pressure to approve instantly before a timer expires"
+  ],
+  "simulation": {
+    "kind": "upi",
+    "title": "The ₹1 refund verification",
+    "sender": "PayBridge Refund Desk (call)",
+    "body": "'Madam, your stuck payment is being refunded. I have sent a collect request of ₹1 to verify your UPI. Please enter your UPI PIN to receive ₹2,499.'",
+    "choices": [
+      {"id": "pin", "label": "Enter UPI PIN to complete 'verification'", "safe": false, "xp": 0, "feedback": "Unsafe. A collect request + UPI PIN sends money OUT of your account. Receiving money never needs a PIN."},
+      {"id": "decline", "label": "Decline the collect request and hang up", "safe": true, "xp": 40, "feedback": "Correct. Declining the request and ending the call stops the debit completely."},
+      {"id": "check", "label": "Open my bank app and check my own transaction history", "safe": true, "xp": 40, "feedback": "Good. Verify in your own app, never through a caller's instructions."},
+      {"id": "share", "label": "Share my UPI ID and OTP so they can credit it", "safe": false, "xp": 0, "feedback": "Unsafe. UPI ID is okay to share for receiving money, but OTP/PIN never."}
+    ]
+  },
+  "quiz": [
+    {"id": "z2-q1", "question": "Do you need a UPI PIN to receive money?", "options": [{"id": "a", "text": "Yes, always"}, {"id": "b", "text": "No, only to send / authorise a debit"}, {"id": "c", "text": "Only for amounts above ₹1,000"}], "answer": "b", "explanation": "Receiving money is passive; a UPI PIN authorises an outgoing payment."},
+    {"id": "z2-q2", "question": "A 'refund' caller sends a collect request. What is it?", "options": [{"id": "a", "text": "Money coming to me"}, {"id": "b", "text": "A request for me to pay them"}, {"id": "c", "text": "A bank security code"}], "answer": "b", "explanation": "Collect requests always ask the receiver to pay the sender."},
+    {"id": "z2-q3", "question": "Before scanning a payment QR, what must you verify?", "options": [{"id": "a", "text": "Only the QR colour"}, {"id": "b", "text": "Payee name, amount and note on the confirmation screen"}, {"id": "c", "text": "Nothing, QR codes are always safe"}], "answer": "b", "explanation": "The confirmation screen is your last chance to catch a swapped payee or amount."}
+  ]
+}

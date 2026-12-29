@@ -1,6 +1,6 @@
 {
   "id": "courier_parcel",
-  "title": "Stuck courier parcel",
+  "title": "Fake courier parcel hold",
   "description": "A caller says your parcel is held until you pay a small fee.",
   "persona": "Meena, a caller claiming to be from the fictional TezPankh Courier. She wants the listener to pay a small 'release fee' or install an app.",
   "tactics": [

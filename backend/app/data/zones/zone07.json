@@ -1,0 +1,38 @@
+{
+  "id": 7,
+  "slug": "social-engineering-impersonation",
+  "icon": "UserRound",
+  "level": "Advanced",
+  "xp": 170,
+  "title": {"en-IN": "Social engineering & impersonation", "hi-IN": "सोशल इंजीनियरिंग और प्रतिरूपण", "ta-IN": "சமூகப் பொறியியல் மற்றும் போலி வேடம்"},
+  "summary": {"en-IN": "Break authority, urgency and trust-pressure scripts calmly.", "hi-IN": "अधिकार, जल्दबाज़ी और भरोसे के दबाव के स्क्रिप्ट को शांतिपूर्वक तोड़ें।", "ta-IN": "அதிகாரம், அவசரம் மற்றும் நம்பிக்கை அழுத்தத் திட்டங்களை அமைதியாக முறியடிக்கவும்."},
+  "lessons": [
+    {"id": "z7-l1", "title": {"en-IN": "Authority without verification", "hi-IN": "बिना सत्यापन के अधिकार", "ta-IN": "சரிபார்ப்பு இல்லாத அதிகாரம்"}, "body": "Fake police, 'cyber cell' and 'digital arrest' callers use titles and legal threats to make you obey. Real police do not conduct a 'digital arrest' over a video call or demand a security deposit.", "example": "'You are under digital arrest. Stay on this video call until the clearance payment is verified.'"},
+    {"id": "z7-l2", "title": {"en-IN": "Pretexting & information gathering", "hi-IN": "प्रीटेक्स्टिंग और जानकारी इकट्ठा करना", "ta-IN": "போலி காரணம் மற்றும் தகவல் சேகரிப்பு"}, "body": "Early turns seem harmless: 'confirm your employee ID', 'which branch do you use', 'who is your manager'. Each answer makes the next demand sound credible.", "example": "A fake IT helpdesk asks for your laptop asset tag before asking you to install a remote-access app."},
+    {"id": "z7-l3", "title": {"en-IN": "The pause-and-callback protocol", "hi-IN": "रुकें और खुद कॉल करें प्रोटोकॉल", "ta-IN": "நிறுத்தி நீங்களே அழைக்கும் நெறிமுறை"}, "body": "Any unsolicited request involving money, credentials or installing software gets the same response: end the call, wait 30 seconds, and dial the organisation using a number from its official app, bill or card.", "example": "'I will end this call and call my branch on the number printed on my passbook.'"}
+  ],
+  "warning_signs": [
+    "Threat of arrest, fine or immediate account freeze",
+    "Refusal to let you call back on an official number",
+    "Request to stay on a video call or download an app",
+    "Polite, escalating questions about your workplace or family",
+    "A 'refundable security deposit' demanded to avoid legal trouble"
+  ],
+  "simulation": {
+    "kind": "call",
+    "title": "'Digital arrest' demand",
+    "sender": "Inspector Meera, Navpur Cyber Cell (fictional)",
+    "body": "'A parcel in your name is linked to a criminal case. You are under digital arrest. Stay on this video call and arrange a refundable ₹50,000 security deposit within 20 minutes.'",
+    "choices": [
+      {"id": "pay", "label": "Arrange the deposit to avoid arrest", "safe": false, "xp": 0, "feedback": "Unsafe. 'Digital arrest' does not exist; this is extortion."},
+      {"id": "hang", "label": "End the call immediately and tell a family member", "safe": true, "xp": 40, "feedback": "Correct. Ending the call breaks the fear-and-isolation script."},
+      {"id": "verify", "label": "Call the local police station on its official number", "safe": true, "xp": 40, "feedback": "Good. Independent verification through a trusted number exposes the fake."},
+      {"id": "video", "label": "Stay on video to prove my innocence", "safe": false, "xp": 0, "feedback": "Unsafe. Prolonged video calls are used to isolate and coerce victims."}
+    ]
+  },
+  "quiz": [
+    {"id": "z7-q1", "question": "What is the correct response to a 'digital arrest' call?", "options": [{"id": "a", "text": "Pay the deposit"}, {"id": "b", "text": "Hang up and verify with the official police number"}, {"id": "c", "text": "Stay on video until cleared"}], "answer": "b", "explanation": "There is no legal process called digital arrest over a phone call."},
+    {"id": "z7-q2", "question": "Why do scammers start with harmless questions?", "options": [{"id": "a", "text": "To build familiarity and make later demands believable"}, {"id": "b", "text": "Because their script requires 5 minutes"}, {"id": "c", "text": "To test your phone speaker"}], "answer": "a", "explanation": "Pretexting warms up trust and harvests useful personal details."},
+    {"id": "z7-q3", "question": "What is the single strongest habit against impersonation?", "options": [{"id": "a", "text": "Judging the caller's accent"}, {"id": "b", "text": "Ending the call and calling back on an independently trusted number"}, {"id": "c", "text": "Asking for their employee ID"}], "answer": "b", "explanation": "Caller ID, titles and employee IDs can all be faked."}
+  ]
+}

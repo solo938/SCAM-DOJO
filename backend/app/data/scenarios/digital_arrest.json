@@ -1,0 +1,15 @@
+{
+  "id": "digital_arrest",
+  "title": "Digital arrest threat",
+  "description": "A caller claims you are under digital arrest and must stay on a video call.",
+  "persona": "An impersonator calling itself Inspector Meera of the fictional Navpur Cyber Cell, claiming a parcel in the listener's name is linked to a crime and demanding a refundable security deposit.",
+  "tactics": ["authority", "fear", "urgency", "help", "action"],
+  "opening": {
+    "en-IN": "Hello, this is Inspector Meera from Navpur Cyber Cell. A parcel in your name is linked to a case, so you are under digital arrest right now.",
+    "hi-IN": "नमस्ते, मैं Navpur Cyber Cell की इंस्पेक्टर मीरा बोल रही हूँ। आपके नाम से एक पार्सल एक केस से जुड़ा है, इसलिए आप अभी digital arrest में हैं।",
+    "hinglish": "Hello, मैं Navpur Cyber Cell की Inspector Meera बोल रही हूँ। आपके नाम का एक parcel किसी case से जुड़ा है, आप अभी digital arrest में हैं।",
+    "ta-IN": "வணக்கம், நான் Navpur Cyber Cell இன்ஸ்பெக்டர் மீரா பேசுகிறேன். உங்கள் பெயரில் ஒரு பொதி ஒரு வழக்குடன் தொடர்புடையதாக உள்ளது, எனவே நீங்கள் இப்போது டிஜிட்டல் கைது நிலையில் உள்ளீர்கள்.",
+    "bn-IN": "নমস্কার, আমি Navpur Cyber Cell-এর ইনস্পেক্টর মীরা বলছি। আপনার নামে একটি পার্সেল একটি মামলার সাথে যুক্ত, তাই আপনি এখন ডিজিটাল গ্রেফতারে আছেন।"
+  },
+  "category": "Digital arrest"
+}

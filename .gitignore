@@ -8,3 +8,13 @@ dist/
 *.mp3
 *.webm
 *.m4a
+
+# Local environment files
+*.local
+
+# Local Cloudflare files
+.wrangler/
+web/.wrangler/
+
+# Local backup files
+*.bak

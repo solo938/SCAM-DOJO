@@ -2,44 +2,330 @@
 @import "@fontsource-variable/geist";
 
 @theme {
-  --font-sans: "Geist Variable", "Noto Sans Devanagari", "Noto Sans Tamil", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-sans: "Geist Variable", "Noto Sans Devanagari", "Noto Sans Tamil",
+    "Noto Sans Bengali", system-ui, sans-serif;
 }
 
-:root { color-scheme: dark; }
+/* SCAM DOJO — unified design tokens.
+   All spacing uses a 4px base. */
+
+:root {
+  color-scheme: dark;
+
+  --dojo-bg: #070b12;
+  --dojo-surface: #0d1420;
+  --dojo-surface-raised: #111c2a;
+  --dojo-border: rgb(255 255 255 / 0.09);
+  --dojo-border-strong: rgb(255 255 255 / 0.15);
+
+  --dojo-text: #f1f5f9;
+  --dojo-text-secondary: #a1adbd;
+  --dojo-text-muted: #8290a2;
+
+  --dojo-emerald: #10b981;
+  --dojo-emerald-hover: #34d399;
+  --dojo-orange: #f97316;
+  --dojo-danger: #f87171;
+  --dojo-warning: #fbbf24;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius-control: 10px;
+  --radius-card: 16px;
+  --radius-panel: 20px;
+
+  --focus-ring: 0 0 0 3px rgb(16 185 129 / 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+}
 
 body {
+  min-width: 320px;
   min-height: 100vh;
+  margin: 0;
   background:
-    radial-gradient(60rem 40rem at 90% -10%, rgb(190 18 60 / 0.35), transparent 60%),
-    radial-gradient(45rem 35rem at -10% 40%, rgb(136 19 55 / 0.3), transparent 60%),
-    radial-gradient(40rem 30rem at 60% 110%, rgb(127 29 29 / 0.3), transparent 60%),
-    #0a0708;
+    radial-gradient(
+      55rem 38rem at 92% -8%,
+      rgb(16 185 129 / 0.12),
+      transparent 62%
+    ),
+    radial-gradient(
+      42rem 34rem at -8% 36%,
+      rgb(6 95 70 / 0.14),
+      transparent 62%
+    ),
+    radial-gradient(
+      38rem 28rem at 62% 108%,
+      rgb(249 115 22 / 0.07),
+      transparent 60%
+    ),
+    var(--dojo-bg);
   background-attachment: fixed;
-  @apply font-sans text-zinc-200 antialiased;
+  color: var(--dojo-text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
-/* Liquid glass: translucent fill, blur, a bright top edge and a soft drop. */
+::selection {
+  background: rgb(16 185 129 / 0.3);
+  color: white;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+a {
+  color: var(--dojo-emerald-hover);
+  text-underline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--dojo-text);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+
+p {
+  line-height: 1.55;
+}
+
+/* Reusable translucent surfaces. */
+
 @utility glass {
-  background: linear-gradient(160deg, rgb(255 255 255 / 0.09), rgb(255 255 255 / 0.025) 45%, rgb(225 29 72 / 0.06));
-  border: 1px solid rgb(255 255 255 / 0.1);
-  backdrop-filter: blur(22px) saturate(160%);
-  -webkit-backdrop-filter: blur(22px) saturate(160%);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12), 0 20px 50px -24px rgb(0 0 0 / 0.8);
+  background: linear-gradient(
+    160deg,
+    rgb(255 255 255 / 0.055),
+    rgb(255 255 255 / 0.018) 55%,
+    rgb(16 185 129 / 0.025)
+  );
+  border: 1px solid var(--dojo-border);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.07),
+    0 16px 40px -28px rgb(0 0 0 / 0.8);
 }
 
-select, textarea {
-  @apply w-full rounded-xl border border-white/10 bg-zinc-950/80 px-3 py-2.5 text-sm text-zinc-100;
+@utility glass-strong {
+  background: linear-gradient(
+    160deg,
+    rgb(16 185 129 / 0.12),
+    rgb(13 20 32 / 0.94) 65%,
+    rgb(249 115 22 / 0.035)
+  );
+  border: 1px solid rgb(16 185 129 / 0.22);
+  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(150%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.1),
+    0 20px 48px -28px rgb(0 0 0 / 0.85);
+}
+
+/* Form controls share one visual baseline. */
+
+select,
+textarea,
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="search"] {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--dojo-border-strong);
+  border-radius: var(--radius-control);
+  background: var(--dojo-surface);
+  padding: 10px 12px;
+  color: var(--dojo-text);
+  font-size: 14px;
+}
+
+select::placeholder,
+textarea::placeholder,
+input::placeholder {
+  color: var(--dojo-text-muted);
+  opacity: 1;
+}
+
+textarea {
+  min-height: 112px;
+  resize: vertical;
+}
+
+input[type="range"],
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--dojo-emerald);
+}
+
+:where(button, a, input, select, textarea) {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Consistent scrollbars without hiding scroll functionality. */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(148 163 184 / 0.3) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgb(148 163 184 / 0.25);
+}
+
+/* Navigation: scrollable on mobile, full sidebar on desktop. */
+
+.dojo-nav {
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+}
+
+.dojo-nav::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgb(16 185 129 / 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 16px rgb(16 185 129 / 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(16 185 129 / 0);
+  }
+}
+
+.animate-float {
+  animation: float-slow 5s ease-in-out infinite;
+}
+
+.animate-live-ring {
+  animation: pulse-ring 1.8s ease-out infinite;
+}
+
+@media (max-width: 767px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .dojo-nav {
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+}
+
+@media (min-width: 768px) {
+  .dojo-nav {
+    max-height: calc(100dvh - 32px);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  * { animation: none !important; transition: none !important; }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
+
 @media (prefers-reduced-transparency: reduce) {
-  .glass { backdrop-filter: none; background: #171112; }
+  .glass,
+  .glass-strong {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: var(--dojo-surface);
+  }
 }
+
 @media print {
-  body { background: #fff; color: #000; }
-  nav, button, .no-print { display: none !important; }
-  .glass { background: none; border-color: #ccc; box-shadow: none; }
-  .glass * { color: #000 !important; }
+  body {
+    background: white;
+    color: black;
+  }
+
+  nav,
+  button,
+  .no-print {
+    display: none !important;
+  }
+
+  .glass,
+  .glass-strong {
+    background: white;
+    border-color: #ccc;
+    box-shadow: none;
+  }
+
+  .glass *,
+  .glass-strong * {
+    color: black !important;
+  }
 }

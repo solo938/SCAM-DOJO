@@ -1,0 +1,38 @@
+{
+  "id": 1,
+  "slug": "phishing-message-manipulation",
+  "icon": "Mail",
+  "level": "Beginner",
+  "xp": 120,
+  "title": {"en-IN": "Phishing & message manipulation", "hi-IN": "फ़िशिंग और संदेश हेरफेर", "ta-IN": "பிஷிங் மற்றும் செய்தி கையாளுதல்"},
+  "summary": {"en-IN": "Spot fake SMS, WhatsApp and email lures before you tap a link.", "hi-IN": "लिंक दबाने से पहले नकली SMS, WhatsApp और ईमेल पहचानें।", "ta-IN": "இணைப்பை அழுத்துவதற்கு முன் போலி SMS, WhatsApp மற்றும் மின்னஞ்சலைக் கண்டறியுங்கள்."},
+  "lessons": [
+    {"id": "z1-l1", "title": {"en-IN": "Lookalike links & sender IDs", "hi-IN": "मिलते-जुलते लिंक और प्रेषक आईडी", "ta-IN": "ஒத்த இணைப்புகள் மற்றும் அனுப்புநர் ஐடி"}, "body": "Scammers register domains that differ by one character (neelsagar-bank.example instead of neelsagar.example) or spoof a sender name. The displayed name is not proof of identity: inspect the full address or URL and never trust a link delivered unexpectedly.", "example": "SMS: 'Neel Sagar Bank: KYC pending today. Verify at ns-bank-kyc.in before 5 PM.' The real bank never sends shortened or hyphenated KYC links."},
+    {"id": "z1-l2", "title": {"en-IN": "Emotional hooks in messages", "hi-IN": "संदेशों में भावनात्मक फँसाना", "ta-IN": "செய்திகளில் உணர்ச்சி தந்திரம்"}, "body": "Phishing compresses a story into one urgent sentence: account blocked, parcel held, prize expiring. Urgency exists to stop you from checking the sender through an independent channel.", "example": "WhatsApp from an unknown number: 'Your account will be disabled in 30 minutes. Call this number now.'"},
+    {"id": "z1-l3", "title": {"en-IN": "Attachments, QR codes and reply-to tricks", "hi-IN": "अटैचमेंट, QR कोड और रिप्लाई ट्रिक्स", "ta-IN": "இணைப்புகள், QR குறியீடுகள் மற்றும் பதில் தந்திரம்"}, "body": "A QR code is just a link in image form. HTML and PDF attachments can host credential forms or scripts. Reply-to headers can show a legitimate address while replies go to the attacker.", "example": "An email that looks like an invoice from a known vendor, but its Reply-To is vendor-billing@gmail.com."}
+  ],
+  "warning_signs": [
+    "Unsolicited urgency or a countdown timer",
+    "A domain with extra hyphens, misspellings or a non-official TLD",
+    "Requests to reply with OTP, PIN, password or card details",
+    "Shortened links (bit.ly, tinyurl) or QR codes for 'verification'",
+    "Sender name does not match the official phone number or email domain"
+  ],
+  "simulation": {
+    "kind": "sms",
+    "title": "KYC expiry SMS",
+    "sender": "NS-BANK",
+    "body": "Dear customer, your Neel Sagar Bank account is blocked due to pending KYC. Update now at https://ns-bank-kyc-update.in/verify before 5 PM today or your salary credit will fail.",
+    "choices": [
+      {"id": "link", "label": "Tap the link and update KYC", "safe": false, "xp": 0, "feedback": "Unsafe. The domain 'ns-bank-kyc-update.in' is not the bank's official site. Urgency plus a non-official link is classic phishing."},
+      {"id": "call", "label": "Call the number printed on my debit card / official app", "safe": true, "xp": 40, "feedback": "Correct. Always verify through a channel you already trust — never through contact details in the suspicious message."},
+      {"id": "reply", "label": "Reply with my customer ID and OTP to fix it fast", "safe": false, "xp": 0, "feedback": "Unsafe. No legitimate bank asks for an OTP or password over SMS."},
+      {"id": "report", "label": "Report the SMS as spam / phishing and delete it", "safe": true, "xp": 40, "feedback": "Good. Reporting trains the carrier filter and protects others."}
+    ]
+  },
+  "quiz": [
+    {"id": "z1-q1", "question": "What is the strongest clue that an SMS is phishing?", "options": [{"id": "a", "text": "It uses my first name"}, {"id": "b", "text": "It creates urgency and points to a non-official link"}, {"id": "c", "text": "It arrives in the afternoon"}], "answer": "b", "explanation": "Urgency plus an unverified link is the core phishing pattern."},
+    {"id": "z1-q2", "question": "A WhatsApp message from a saved contact asks for your OTP. What should you do?", "options": [{"id": "a", "text": "Send it because I know the contact"}, {"id": "b", "text": "Call that contact on a known number to check"}, {"id": "c", "text": "Forward the OTP to a friend"}], "answer": "b", "explanation": "Accounts can be cloned or hijacked. Verify the person independently before sharing anything."},
+    {"id": "z1-q3", "question": "What does a QR code in a payment message actually contain?", "options": [{"id": "a", "text": "A secure government certificate"}, {"id": "b", "text": "Usually a URL or payment instruction"}, {"id": "c", "text": "An antivirus scan"}], "answer": "b", "explanation": "Treat QR codes like links: preview them before opening."}
+  ]
+}
